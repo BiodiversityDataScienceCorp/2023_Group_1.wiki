@@ -1,0 +1,1 @@
+[PowerPoint Presentation -- Ranya boylii](https://docs.google.com/presentation/d/1ys9IFqcUvmG6tN3koqloQrvUpDOJHxn_RPlZ9ECnhf8/edit?usp=sharing)
